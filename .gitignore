@@ -1,0 +1,8 @@
+*.pdf
+*.o
+woody_woodpacker
+woody
+OctoLIB
+.zed/
+obj
+include/stub.h
